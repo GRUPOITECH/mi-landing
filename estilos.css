@@ -561,10 +561,25 @@ strong {
   gap: var(--espaciado-lg);
   margin-bottom: var(--espaciado-3xl);
   animation: slideInUp var(--transicion-normal) 0.4s ease-out both;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-buttons-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-lg);
+  width: 100%;
 }
 
 @media (min-width: 640px) {
   .hero-buttons {
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons-group {
     flex-direction: row;
     justify-content: center;
     flex-wrap: wrap;
@@ -1039,6 +1054,17 @@ strong {
   display: flex;
   margin: var(--espaciado-2xl) auto;
   width: 100%;
+}
+
+.hero-buttons .btn-contacto {
+  width: 100%;
+  font-size: 20px;
+}
+
+@media (min-width: 640px) {
+  .hero-buttons .btn-contacto {
+    width: 100%;
+  }
 }
 
 @media (min-width: 640px) {
