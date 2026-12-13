@@ -12,30 +12,34 @@
     
     <link rel="preload" href="fuentes/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
     <title>José González Camacho | CEO de GrupoITECH</title>
-    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <!-- Header y Navegación -->
-    <header class="header" role="banner">
-      <div class="header-contenedor">
-        <a href="#inicio" class="logo">
-          <span class="logo-initials">JG</span>
-          <span class="logo-text">José González Camacho</span>
+    <header class="sticky top-0 z-50 bg-fondo-oscuro border-b border-white/15 shadow-sm" role="banner">
+      <div class="max-w-6xl mx-auto px-4 md:px-8 py-4 flex justify-between items-center gap-6">
+        <!-- Logo -->
+        <a href="#inicio" class="flex items-center gap-3 text-white no-underline font-bold hover:text-white">
+          <span class="flex items-center justify-center w-10 h-10 bg-gradient-to-br from-acento to-acento-hover text-white rounded-md font-bold text-base">JG</span>
+          <span class="text-xl hidden lg:inline whitespace-nowrap">José González Camacho</span>
         </a>
         
-        <nav class="nav" role="navigation" aria-label="Navegación principal">
-          <button class="nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
-            <span></span>
-            <span></span>
-            <span></span>
+        <!-- Navegación -->
+        <nav class="flex items-center gap-6" role="navigation" aria-label="Navegación principal">
+          <!-- Botón toggle para móvil -->
+          <button class="flex flex-col gap-1.5 bg-transparent border-none cursor-pointer p-2 -m-2 md:hidden nav-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="nav-menu">
+            <span class="block w-6 h-0.5 bg-white rounded-sm transition-all duration-150"></span>
+            <span class="block w-6 h-0.5 bg-white rounded-sm transition-all duration-150"></span>
+            <span class="block w-6 h-0.5 bg-white rounded-sm transition-all duration-150"></span>
           </button>
           
-          <ul id="nav-menu" class="nav-menu">
-            <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
-            <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
-            <li><a href="#servicios" class="nav-link">Servicios</a></li>
-            <li><a href="#formacion" class="nav-link">Formación</a></li>
-            <li><a href="#contacto" class="nav-link">Contacto</a></li>
+          <!-- Menú navegación -->
+          <ul id="nav-menu" class="nav-menu hidden md:flex flex-col md:flex-row gap-0 md:gap-4 absolute md:static top-full left-0 right-0 bg-fondo-oscuro md:bg-transparent border-b md:border-0 border-white/8 p-4 md:p-0 shadow-md md:shadow-none">
+            <li><a href="#sobre-mi" class="block px-4 md:px-3 py-3 md:py-2 text-slate-400 hover:text-white no-underline font-medium text-lg md:text-sm transition-colors duration-150">Sobre mí</a></li>
+            <li><a href="#habilidades" class="block px-4 md:px-3 py-3 md:py-2 text-slate-400 hover:text-white no-underline font-medium text-lg md:text-sm transition-colors duration-150">Habilidades</a></li>
+            <li><a href="#servicios" class="block px-4 md:px-3 py-3 md:py-2 text-slate-400 hover:text-white no-underline font-medium text-lg md:text-sm transition-colors duration-150">Servicios</a></li>
+            <li><a href="#formacion" class="block px-4 md:px-3 py-3 md:py-2 text-slate-400 hover:text-white no-underline font-medium text-lg md:text-sm transition-colors duration-150">Formación</a></li>
+            <li><a href="#contacto" class="block px-4 md:px-3 py-3 md:py-2 text-slate-400 hover:text-white no-underline font-medium text-lg md:text-sm transition-colors duration-150">Contacto</a></li>
           </ul>
         </nav>
       </div>
