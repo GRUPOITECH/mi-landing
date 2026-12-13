@@ -9,22 +9,22 @@ document.addEventListener('DOMContentLoaded', () => {
     navToggle.addEventListener('click', () => {
       const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
       navToggle.setAttribute('aria-expanded', !isExpanded);
-      navMenu.classList.toggle('active');
+      navMenu.classList.toggle('max-md:hidden');
     });
 
     // Cerrar menú al hacer click en un enlace
     navLinks.forEach(link => {
       link.addEventListener('click', () => {
         navToggle.setAttribute('aria-expanded', 'false');
-        navMenu.classList.remove('active');
+        navMenu.classList.add('max-md:hidden');
       });
     });
 
     // Cerrar menú al hacer click fuera
     document.addEventListener('click', (e) => {
-      if (!e.target.closest('.nav') && navMenu.classList.contains('active')) {
+      if (!e.target.closest('.nav') && !navMenu.classList.contains('max-md:hidden')) {
         navToggle.setAttribute('aria-expanded', 'false');
-        navMenu.classList.remove('active');
+        navMenu.classList.add('max-md:hidden');
       }
     });
   }

@@ -2,143 +2,87 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: 'Inter';
+  src: url('fuentes/inter-latin-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   html {
-    scroll-behavior: smooth;
+    @apply scroll-smooth;
   }
 
-  h1, h2, h3, h4, h5, h6 {
-    @apply leading-tight font-bold;
+  h1, h2, h3 {
+    @apply mb-4 font-bold leading-[1.2];
   }
 
   h1 {
-    @apply text-principal;
+    @apply text-[clamp(28px,5vw,48px)] text-principal;
   }
 
   h2 {
-    @apply text-principal;
+    @apply text-[clamp(24px,4vw,36px)] text-principal;
   }
 
   h3 {
-    @apply text-principal;
+    @apply text-xl text-principal;
+  }
+
+  p {
+    @apply mb-4 leading-[1.8] text-[#666];
+  }
+
+  a {
+    @apply text-acento transition-colors duration-150;
   }
 
   strong {
-    @apply font-bold text-principal;
+    @apply font-semibold text-principal;
   }
 
   address {
     @apply not-italic;
   }
-
-  /* Animaciones del Hero */
-  @keyframes fadeIn {
-    from {
-      opacity: 0;
-    }
-    to {
-      opacity: 1;
-    }
-  }
-
-  @keyframes slideInUp {
-    from {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
-  }
-
-  .animation-fadeIn {
-    animation: fadeIn 500ms ease-out;
-  }
-
-  .animation-slideInUp {
-    animation: slideInUp 300ms ease-out both;
-  }
 }
 
 @layer components {
-  /* Animaciones del toggle del menú */
-  .nav-toggle[aria-expanded="true"] span:nth-child(1) {
-    @apply rotate-45 translate-x-1 translate-y-2;
+  .contenedor {
+    @apply mx-auto max-w-[1200px] px-4 min-[1260px]:max-w-[max(1200px,min(1600px,calc(100%_-_168px)))] min-[1260px]:px-0;
   }
 
-  .nav-toggle[aria-expanded="true"] span:nth-child(2) {
-    @apply opacity-0;
+  .seccion {
+    @apply relative border-t border-white/15 px-4 py-16 max-[480px]:py-12;
   }
 
-  .nav-toggle[aria-expanded="true"] span:nth-child(3) {
-    @apply -rotate-45 translate-x-1 -translate-y-2;
+  .seccion-numero {
+    @apply mb-4 block text-[64px] font-bold leading-none text-white/10;
   }
 
-  .nav-menu.active {
-    @apply flex;
+  .seccion-titulo {
+    @apply mb-8 text-white;
+  }
+
+  .lista-check li {
+    @apply py-2 leading-[1.6] text-white/85;
+  }
+
+  .lista-check li::before {
+    @apply mr-2 font-bold text-acento-claro;
+    content: '✓ ';
   }
 
   .btn {
-    @apply inline-flex items-center justify-center gap-2 px-6 py-3 font-medium border-2 border-transparent rounded-md cursor-pointer text-base transition-all duration-150 no-underline whitespace-nowrap select-none;
-  }
-
-  .btn:hover {
-    @apply -translate-y-1 shadow-md;
-  }
-
-  .btn:focus {
-    @apply outline-2 outline-offset-2 outline-acento;
+    @apply inline-flex cursor-pointer select-none items-center justify-center gap-2 whitespace-nowrap rounded-md border-2 border-transparent px-6 py-3 text-base font-medium transition-all duration-150 hover:-translate-y-1 hover:shadow-md focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-acento active:scale-[.98];
   }
 
   .btn-primary {
-    @apply bg-acento text-white;
-  }
-
-  .btn-primary:hover {
-    @apply text-white;
-  }
-
-  .btn-primary:active {
-    @apply scale-95;
+    @apply bg-acento text-white hover:text-white;
   }
 
   .btn-whatsapp {
-    @apply bg-green-500 text-white;
-  }
-
-  .btn-whatsapp:hover {
-    @apply text-white;
-  }
-
-  .btn-whatsapp:active {
-    @apply scale-95;
-  }
-
-  .btn-whatsapp:focus {
-    @apply outline-green-500;
-  }
-
-  .btn-outline {
-    @apply bg-transparent text-acento border-acento;
-  }
-
-  .btn-outline:active {
-    @apply scale-95;
-  }
-
-  .hero .btn-outline,
-  .hero .btn-outline:hover {
-    @apply text-white border-white;
-  }
-
-  .contenedor {
-    @apply max-w-4xl mx-auto px-4;
-  }
-
-  @media (min-width: 1260px) {
-    .contenedor {
-      @apply max-w-6xl px-0;
-    }
+    @apply bg-whatsapp text-white hover:text-white focus:outline-whatsapp;
   }
 }
