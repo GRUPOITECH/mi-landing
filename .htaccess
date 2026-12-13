@@ -1,0 +1,29 @@
+# --- Preparado para agentes de IA (jgonzalez.grupoitech.com) ---
+Options -MultiViews
+AddType text/markdown .md
+AddType text/plain .txt
+AddDefaultCharset utf-8
+AddCharset utf-8 .md .txt .json .xml
+
+RewriteEngine On
+
+# Servidor MCP en /mcp
+RewriteRule ^mcp/?$ mcp.php [L]
+
+# Negociación de contenido: si un agente pide Markdown, servir index.md
+RewriteCond %{HTTP:Accept} text/markdown [NC]
+RewriteRule ^(index\.html)?$ index.md [L,E=MD_NEG:1]
+
+<IfModule mod_headers.c>
+  # Cabeceras Link (RFC 8288) en la página de inicio
+  <FilesMatch "^(index\.html|index\.md)$">
+    Header always set Link "<https://jgonzalez.grupoitech.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://jgonzalez.grupoitech.com/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://jgonzalez.grupoitech.com/sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", <https://jgonzalez.grupoitech.com/.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+    Header always merge Vary "Accept"
+  </FilesMatch>
+  <FilesMatch "\.md$">
+    Header always set Content-Type "text/markdown; charset=utf-8"
+  </FilesMatch>
+  <FilesMatch "^server-card\.json$">
+    Header always set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+</IfModule>

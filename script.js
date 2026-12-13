@@ -104,3 +104,69 @@ if (!('scrollBehavior' in document.documentElement.style)) {
     });
   });
 }
+// WebMCP: herramientas para agentes de IA que se ejecutan en el navegador
+// (https://webmachinelearning.github.io/webmcp/). Solo se registran si el
+// navegador expone navigator.modelContext; en el resto no hace nada.
+(function registrarHerramientasWebMCP() {
+  const mc = typeof navigator !== 'undefined' && navigator.modelContext;
+  if (!mc || typeof mc.registerTool !== 'function') return;
+
+  const CONTACTO = {
+    nombre: 'José González Camacho',
+    cargo: 'CEO de GrupoITECH',
+    telefono: '+34627355297',
+    whatsapp: 'https://wa.me/34627355297',
+    email: 'jgonzalez@grupoitech.com',
+    web: 'https://jgonzalez.grupoitech.com/',
+    empresa: { nombre: 'GrupoITECH', web: 'https://grupoitech.com/', direccion: 'C/ Mercurio, 1 - Local, 14014 Córdoba (España)', telefono: '+34957437919' }
+  };
+
+  const SERVICIOS = [
+    { nombre: 'Venta y reparación de ordenadores', descripcion: 'Ordenadores y portátiles nuevos y reacondicionados. Diagnóstico, reparación y puesta a punto.' },
+    { nombre: 'Venta y alquiler de TPVs', descripcion: 'Terminales punto de venta para comercio y hostelería, con instalación, soporte y mantenimiento.' },
+    { nombre: 'Instalación de redes', descripcion: 'Redes cableadas y WiFi estables y seguras para tu negocio o tu hogar.' },
+    { nombre: 'Alarmas y videovigilancia', descripcion: 'Instalación de alarmas sin cuotas y cámaras con acceso desde el móvil.' }
+  ];
+
+  const texto = obj => ({ content: [{ type: 'text', text: JSON.stringify(obj, null, 2) }] });
+
+  const herramientas = [
+    {
+      name: 'obtener_contacto',
+      description: 'Devuelve los datos de contacto de José González Camacho, CEO de GrupoITECH (teléfono, WhatsApp, email y dirección de la empresa).',
+      inputSchema: { type: 'object', properties: {} },
+      annotations: { readOnlyHint: true },
+      execute: async () => texto(CONTACTO)
+    },
+    {
+      name: 'listar_servicios',
+      description: 'Lista los servicios que ofrece José González Camacho / GrupoITECH: ordenadores, TPV, redes, alarmas y videovigilancia.',
+      inputSchema: { type: 'object', properties: {} },
+      annotations: { readOnlyHint: true },
+      execute: async () => texto(SERVICIOS)
+    },
+    {
+      name: 'preparar_mensaje_whatsapp',
+      description: 'Abre WhatsApp con un mensaje ya redactado para José González Camacho. El usuario revisa y envía el mensaje él mismo.',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          nombre: { type: 'string', description: 'Nombre de la persona que escribe' },
+          contacto: { type: 'string', description: 'Email o teléfono para responder' },
+          mensaje: { type: 'string', description: 'Consulta o problema a resolver' }
+        },
+        required: ['nombre', 'contacto', 'mensaje']
+      },
+      execute: async ({ nombre, contacto, mensaje }) => {
+        const t = `Hola José, me llamo ${nombre}. Mi contacto es ${contacto}. Mi mensaje: ${mensaje}`;
+        const url = `${CONTACTO.whatsapp}?text=${encodeURIComponent(t)}`;
+        window.open(url, '_blank');
+        return texto({ abierto: true, url });
+      }
+    }
+  ];
+
+  for (const h of herramientas) {
+    try { mc.registerTool(h); } catch (e) { console.warn('WebMCP:', h.name, e); }
+  }
+})();

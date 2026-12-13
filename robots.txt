@@ -1,0 +1,8 @@
+# robots.txt de https://jgonzalez.grupoitech.com
+# Content Signals (https://contentsignals.org): search = indexar y mostrar en buscadores,
+# ai-input = usar como fuente en respuestas de IA, ai-train = entrenar modelos.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://jgonzalez.grupoitech.com/sitemap.xml

@@ -1,0 +1,22 @@
+# José González Camacho | CEO de GrupoITECH
+
+> Página personal de José González Camacho, CEO de GrupoITECH (Córdoba, España). Tecnología para empresas y particulares: venta y reparación de ordenadores, venta y alquiler de TPV, instalación de redes, alarmas y videovigilancia.
+
+Idioma del sitio: español. Los datos de contacto (teléfono, WhatsApp y email) están en la página de inicio.
+
+## Páginas
+
+- [Página de inicio (Markdown)](https://jgonzalez.grupoitech.com/index.md): perfil, servicios, formación y contacto en texto plano
+- [Página de inicio (HTML)](https://jgonzalez.grupoitech.com/): versión para personas
+- [Aviso legal y condiciones de uso](https://jgonzalez.grupoitech.com/aviso-legal.html)
+- [Política de privacidad](https://jgonzalez.grupoitech.com/privacidad.html)
+- [Sitemap](https://jgonzalez.grupoitech.com/sitemap.xml)
+
+## Para agentes
+
+- [Servidor MCP](https://jgonzalez.grupoitech.com/mcp): herramientas de solo lectura `obtener_contacto` y `listar_servicios` (Streamable HTTP, sin autenticación)
+- [MCP Server Card](https://jgonzalez.grupoitech.com/.well-known/mcp/server-card.json)
+
+## Opcional
+
+- [GrupoITECH](https://grupoitech.com/): web de la empresa

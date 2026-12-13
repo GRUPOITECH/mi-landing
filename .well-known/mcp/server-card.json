@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "jgonzalez-grupoitech",
+    "title": "José González Camacho | GrupoITECH",
+    "version": "1.0.0"
+  },
+  "description": "Información pública de José González Camacho, CEO de GrupoITECH (Córdoba, España): datos de contacto y servicios (ordenadores, TPV, redes, alarmas y videovigilancia). Solo lectura.",
+  "websiteUrl": "https://jgonzalez.grupoitech.com/",
+  "documentationUrl": "https://jgonzalez.grupoitech.com/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://jgonzalez.grupoitech.com/mcp"
+  },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "authentication": { "required": false },
+  "tools": [
+    { "name": "obtener_contacto", "description": "Datos de contacto de José González Camacho y de GrupoITECH." },
+    { "name": "listar_servicios", "description": "Servicios que ofrece GrupoITECH." }
+  ]
+}

@@ -9,10 +9,90 @@
     <meta property="og:title" content="José González Camacho | CEO de GrupoITECH">
     <meta property="og:description" content="CEO de GrupoITECH. Tecnología para empresas y particulares: informática, TPV, redes, alarmas y videovigilancia.">
     <meta property="og:type" content="website">
-    
+    <meta property="og:url" content="https://jgonzalez.grupoitech.com/">
+    <meta property="og:locale" content="es_ES">
+
     <link rel="preload" href="fuentes/inter-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
     <title>José González Camacho | CEO de GrupoITECH</title>
+    <link rel="canonical" href="https://jgonzalez.grupoitech.com/">
+    <link rel="alternate" type="text/markdown" href="https://jgonzalez.grupoitech.com/index.md" title="Versión Markdown">
+    <link rel="describedby" type="text/plain" href="https://jgonzalez.grupoitech.com/llms.txt">
+    <link rel="sitemap" type="application/xml" href="https://jgonzalez.grupoitech.com/sitemap.xml">
     <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://grupoitech.com/#organization",
+          "name": "GrupoITECH",
+          "legalName": "ITECH Soluciones Globales, S.L.",
+          "url": "https://grupoitech.com/",
+          "telephone": "+34 957 43 79 19",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "C/ Mercurio, 1 - Local",
+            "postalCode": "14014",
+            "addressLocality": "Córdoba",
+            "addressRegion": "Córdoba",
+            "addressCountry": "ES"
+          },
+          "founder": { "@id": "https://jgonzalez.grupoitech.com/#person" },
+          "sameAs": [
+            "https://grupoitech.com/",
+            "https://www.google.com/maps?cid=14127498659666409440"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://jgonzalez.grupoitech.com/#person",
+          "name": "José González Camacho",
+          "givenName": "José",
+          "familyName": "González Camacho",
+          "jobTitle": "CEO",
+          "worksFor": { "@id": "https://grupoitech.com/#organization" },
+          "url": "https://jgonzalez.grupoitech.com/",
+          "telephone": "+34 627 355 297",
+          "email": "mailto:jgonzalez@grupoitech.com",
+          "knowsLanguage": "es",
+          "knowsAbout": ["Informática", "Terminales punto de venta (TPV)", "Redes informáticas", "Alarmas", "Videovigilancia", "Ahorro energético"],
+          "sameAs": [
+            "https://grupoitech.com/"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://jgonzalez.grupoitech.com/#website",
+          "url": "https://jgonzalez.grupoitech.com/",
+          "name": "José González Camacho | CEO de GrupoITECH",
+          "inLanguage": "es-ES",
+          "publisher": { "@id": "https://jgonzalez.grupoitech.com/#person" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://jgonzalez.grupoitech.com/#webpage",
+          "url": "https://jgonzalez.grupoitech.com/",
+          "name": "José González Camacho | CEO de GrupoITECH",
+          "description": "CEO de GrupoITECH. Tecnología para empresas y particulares: informática, TPV, redes, alarmas y videovigilancia.",
+          "inLanguage": "es-ES",
+          "isPartOf": { "@id": "https://jgonzalez.grupoitech.com/#website" },
+          "mainEntity": { "@id": "https://jgonzalez.grupoitech.com/#person" }
+        },
+        {
+          "@type": "OfferCatalog",
+          "@id": "https://jgonzalez.grupoitech.com/#servicios",
+          "name": "Servicios",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Venta y reparación de ordenadores", "description": "Ordenadores y portátiles nuevos y reacondicionados. Diagnóstico, reparación y puesta a punto.", "provider": { "@id": "https://grupoitech.com/#organization" }, "areaServed": "Córdoba, España" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Venta y alquiler de TPVs", "description": "Terminales punto de venta para comercio y hostelería, con instalación, soporte y mantenimiento.", "provider": { "@id": "https://grupoitech.com/#organization" }, "areaServed": "Córdoba, España" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Instalación de redes", "description": "Redes cableadas y WiFi estables y seguras para tu negocio o tu hogar.", "provider": { "@id": "https://grupoitech.com/#organization" }, "areaServed": "Córdoba, España" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alarmas y videovigilancia", "description": "Instalación de alarmas sin cuotas y cámaras con acceso desde el móvil.", "provider": { "@id": "https://grupoitech.com/#organization" }, "areaServed": "Córdoba, España" } }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body class="bg-white font-sans text-base leading-[1.6] text-[#333] antialiased max-[480px]:text-[15px]">
     <!-- Header y Navegación -->
@@ -293,7 +373,7 @@
             </a></li>
           </ul>
 
-          <form class="mx-auto mt-12 flex max-w-[600px] flex-col gap-6 border-t border-white/20 pt-12 print:hidden" id="form-contacto" method="GET" action="https://wa.me/34627355297">
+          <form class="mx-auto mt-12 flex max-w-[600px] flex-col gap-6 border-t border-white/20 pt-12 print:hidden" id="form-contacto" toolname="contactar_por_whatsapp" tooldescription="Prepara un mensaje de WhatsApp para José González Camacho (CEO de GrupoITECH) con el nombre, el contacto y la consulta del visitante. El usuario debe confirmar el envío en WhatsApp." method="GET" action="https://wa.me/34627355297">
             <div class="flex flex-col gap-2">
               <label for="nombre" class="text-sm text-white">Nombre</label>
               <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required aria-required="true" class="rounded-md border border-white/30 bg-white/10 px-4 py-3 text-base text-white transition-all duration-150 placeholder:text-white/50 focus:border-acento focus:bg-white/15 focus:shadow-[0_0_0_3px_rgba(67,97,238,0.1)] focus:outline-none">
@@ -324,6 +404,12 @@
       <div class="contenedor">
         <p class="mb-2 text-sm">&copy; 2026 José González Camacho</p>
         <p class="mb-0 text-sm text-white/50">CEO de GrupoITECH</p>
+        <nav class="mt-4 text-sm" aria-label="Enlaces del sitio">
+          <a href="#sobre-mi" rel="about" style="color:inherit;margin:0 .5rem">Sobre mí</a> ·
+          <a href="#contacto" rel="contact" style="color:inherit;margin:0 .5rem">Contacto</a> ·
+          <a href="aviso-legal.html" rel="terms-of-service" style="color:inherit;margin:0 .5rem">Aviso legal y condiciones</a> ·
+          <a href="privacidad.html" rel="privacy-policy" style="color:inherit;margin:0 .5rem">Privacidad</a>
+        </nav>
       </div>
     </footer>
 
