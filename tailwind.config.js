@@ -12,6 +12,7 @@ module.exports = {
         'acento-hover': '#3651d4',
         'acento-claro': '#6b86f5',
         'fondo-oscuro': '#10101f',
+        'info': '#0ea5e9',
       },
       fontFamily: {
         'inter': ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'Helvetica Neue', 'Arial', 'sans-serif'],
