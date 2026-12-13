@@ -832,6 +832,10 @@ address {
   margin-left: 0.75rem;
 }
 
+.mt-10 {
+  margin-top: 2.5rem;
+}
+
 .mt-12 {
   margin-top: 3rem;
 }
@@ -1157,11 +1161,6 @@ address {
   padding-right: 1rem;
 }
 
-.px-5 {
-  padding-left: 1.25rem;
-  padding-right: 1.25rem;
-}
-
 .px-6 {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
@@ -1194,6 +1193,10 @@ address {
 
 .pt-12 {
   padding-top: 3rem;
+}
+
+.pt-8 {
+  padding-top: 2rem;
 }
 
 .text-left {
@@ -1273,21 +1276,12 @@ address {
   text-transform: uppercase;
 }
 
-.leading-\[1\.65\] {
-  line-height: 1.65;
-}
-
 .leading-\[1\.6\] {
   line-height: 1.6;
 }
 
 .tracking-\[0\.16em\] {
   letter-spacing: 0.16em;
-}
-
-.text-\[\#222\] {
-  --tw-text-opacity: 1;
-  color: rgb(34 34 34 / var(--tw-text-opacity, 1));
 }
 
 .text-\[\#333\] {
@@ -1303,10 +1297,6 @@ address {
 .text-acento-claro {
   --tw-text-opacity: 1;
   color: rgb(107 134 245 / var(--tw-text-opacity, 1));
-}
-
-.text-inherit {
-  color: inherit;
 }
 
 .text-slate-300 {
@@ -1761,50 +1751,24 @@ address {
   }
 }
 
-.\[\&_h1\]\:mb-1 h1 {
-  margin-bottom: 0.25rem;
+.\[\&_a\:hover\]\:text-white a:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
-.\[\&_h1\]\:text-\[1\.8rem\] h1 {
-  font-size: 1.8rem;
+.\[\&_a\]\:text-acento-claro a {
+  --tw-text-opacity: 1;
+  color: rgb(107 134 245 / var(--tw-text-opacity, 1));
 }
 
-.\[\&_h1\]\:text-inherit h1 {
-  color: inherit;
+.\[\&_a\]\:underline a {
+  text-decoration-line: underline;
 }
 
-.\[\&_h2\]\:mb-3 h2 {
-  margin-bottom: 0.75rem;
+.\[\&_a\]\:underline-offset-2 a {
+  text-underline-offset: 2px;
 }
 
-.\[\&_h2\]\:mt-8 h2 {
-  margin-top: 2rem;
-}
-
-.\[\&_h2\]\:text-\[1\.2rem\] h2 {
-  font-size: 1.2rem;
-}
-
-.\[\&_h2\]\:text-inherit h2 {
-  color: inherit;
-}
-
-.\[\&_p\]\:leading-\[1\.65\] p {
-  line-height: 1.65;
-}
-
-.\[\&_p\]\:text-inherit p {
-  color: inherit;
-}
-
-.\[\&_ul\]\:mb-4 ul {
-  margin-bottom: 1rem;
-}
-
-.\[\&_ul\]\:list-disc ul {
-  list-style-type: disc;
-}
-
-.\[\&_ul\]\:pl-6 ul {
-  padding-left: 1.5rem;
+.\[\&_p\]\:text-white\/85 p {
+  color: rgb(255 255 255 / 0.85);
 }
