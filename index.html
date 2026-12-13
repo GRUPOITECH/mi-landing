@@ -364,61 +364,84 @@
       </section>
 
       <!-- Sección Contacto -->
-      <section id="contacto" class="seccion seccion-contacto" aria-labelledby="contacto-titulo">
-        <div class="contenedor">
-          <span class="seccion-numero" aria-hidden="true">05</span>
-          <h2 id="contacto-titulo" class="seccion-titulo">Hablemos de tu problema</h2>
-          <p class="contacto-descripcion">Llámame, escríbeme o déjame un mensaje. Te respondo lo antes posible.</p>
+      <section id="contacto" class="bg-gradient-to-br from-principal to-secundario text-white px-4 py-24 md:py-32 relative border-t border-white/15" aria-labelledby="contacto-titulo">
+        <div class="max-w-6xl mx-auto">
+          <span class="text-6xl md:text-8xl font-bold text-white/10 mb-4 block leading-none" aria-hidden="true">05</span>
+          <h2 id="contacto-titulo" class="text-4xl md:text-5xl font-bold text-white mb-4">Hablemos de tu problema</h2>
+          <p class="text-lg md:text-xl text-gray-300 mb-12">Llámame, escríbeme o déjame un mensaje. Te respondo lo antes posible.</p>
           
-          <ul class="contacto-opciones">
-            <li><a href="tel:+34627355297" class="contacto-btn" aria-label="Llamar a José González">
-              <span class="contacto-icono"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg></span>
-              <span class="contacto-texto">
-                <span class="contacto-titulo">Llamar</span>
-                <span class="contacto-valor">+34 627 355 297</span>
+          <!-- Opciones de contacto -->
+          <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+            <!-- Opción 1: Llamar -->
+            <li><a href="tel:+34627355297" class="flex gap-6 p-6 bg-white/10 border border-white/20 rounded-lg hover:bg-white/15 hover:border-white/30 transition-all duration-300" aria-label="Llamar a José González">
+              <span class="flex items-center justify-center w-12 h-12 flex-shrink-0 rounded-lg bg-acento text-white">
+                <svg class="w-6 h-6 stroke-current fill-none stroke-[1.75] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+                </svg>
+              </span>
+              <span class="flex flex-col gap-1 justify-center">
+                <span class="font-bold text-lg">Llamar</span>
+                <span class="text-gray-300">+34 627 355 297</span>
               </span>
             </a></li>
             
-            <li><a href="https://wa.me/34627355297?text=Hola%20José%2C%20" class="contacto-btn" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp">
-              <span class="contacto-icono"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></span>
-              <span class="contacto-texto">
-                <span class="contacto-titulo">WhatsApp</span>
-                <span class="contacto-valor">+34 627 355 297</span>
+            <!-- Opción 2: WhatsApp -->
+            <li><a href="https://wa.me/34627355297?text=Hola%20José%2C%20" class="flex gap-6 p-6 bg-white/10 border border-white/20 rounded-lg hover:bg-white/15 hover:border-white/30 transition-all duration-300" target="_blank" rel="noopener noreferrer" aria-label="Enviar mensaje por WhatsApp">
+              <span class="flex items-center justify-center w-12 h-12 flex-shrink-0 rounded-lg bg-green-500 text-white">
+                <svg class="w-6 h-6 stroke-current fill-none stroke-[1.75] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" />
+                </svg>
+              </span>
+              <span class="flex flex-col gap-1 justify-center">
+                <span class="font-bold text-lg">WhatsApp</span>
+                <span class="text-gray-300">+34 627 355 297</span>
               </span>
             </a></li>
             
-            <li><a href="mailto:jgonzalez@grupoitech.com" class="contacto-btn" aria-label="Enviar email a José González">
-              <span class="contacto-icono"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
-  <rect x="2" y="4" width="20" height="16" rx="2" /></svg></span>
-              <span class="contacto-texto">
-                <span class="contacto-titulo">Email</span>
-                <span class="contacto-valor">jgonzalez@grupoitech.com</span>
+            <!-- Opción 3: Email -->
+            <li><a href="mailto:jgonzalez@grupoitech.com" class="flex gap-6 p-6 bg-white/10 border border-white/20 rounded-lg hover:bg-white/15 hover:border-white/30 transition-all duration-300" aria-label="Enviar email a José González">
+              <span class="flex items-center justify-center w-12 h-12 flex-shrink-0 rounded-lg bg-info text-white">
+                <svg class="w-6 h-6 stroke-current fill-none stroke-[1.75] stroke-linecap-round stroke-linejoin-round" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                </svg>
+              </span>
+              <span class="flex flex-col gap-1 justify-center">
+                <span class="font-bold text-lg">Email</span>
+                <span class="text-gray-300">jgonzalez@grupoitech.com</span>
               </span>
             </a></li>
           </ul>
 
-          <form class="formulario-contacto" id="form-contacto" method="GET" action="https://wa.me/34627355297">
-              <p class="form-grupo">
-                <label for="nombre">Nombre</label>
-                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required aria-required="true">
-              </p>
-              
-              <p class="form-grupo">
-                <label for="contacto-entrada">Email o teléfono</label>
-                <input type="text" id="contacto-entrada" name="contacto" placeholder="Email o teléfono" required aria-required="true">
-              </p>
-              
-              <p class="form-grupo">
-                <label for="mensaje">Mensaje</label>
-                <textarea id="mensaje" name="text" placeholder="Cuéntame tu problema" rows="4" required aria-required="true"></textarea>
-              </p>
-              
-              <button type="submit" class="btn btn-whatsapp btn-enviar">
-                <svg class="icono-boton" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
-  <path d="m21.854 2.147-10.94 10.939" /></svg>
-                <span>Enviar por WhatsApp</span>
-              </button>
-            </form>
+          <!-- Formulario de contacto -->
+          <form class="max-w-2xl mx-auto mt-16 pt-16 border-t border-white/20" id="form-contacto" method="GET" action="https://wa.me/34627355297">
+            <!-- Campo Nombre -->
+            <div class="flex flex-col gap-2 mb-6">
+              <label for="nombre" class="text-white font-medium">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required aria-required="true" class="px-4 py-3 border border-white/30 rounded-lg bg-white/10 text-white placeholder-white/50 font-family transition-all duration-150 focus:outline-none focus:bg-white/15 focus:border-acento focus:shadow-[0_0_0_3px_rgba(67,97,238,0.1)]">
+            </div>
+            
+            <!-- Campo Email o teléfono -->
+            <div class="flex flex-col gap-2 mb-6">
+              <label for="contacto-entrada" class="text-white font-medium">Email o teléfono</label>
+              <input type="text" id="contacto-entrada" name="contacto" placeholder="Email o teléfono" required aria-required="true" class="px-4 py-3 border border-white/30 rounded-lg bg-white/10 text-white placeholder-white/50 font-family transition-all duration-150 focus:outline-none focus:bg-white/15 focus:border-acento focus:shadow-[0_0_0_3px_rgba(67,97,238,0.1)]">
+            </div>
+            
+            <!-- Campo Mensaje -->
+            <div class="flex flex-col gap-2 mb-8">
+              <label for="mensaje" class="text-white font-medium">Mensaje</label>
+              <textarea id="mensaje" name="text" placeholder="Cuéntame tu problema" rows="4" required aria-required="true" class="px-4 py-3 border border-white/30 rounded-lg bg-white/10 text-white placeholder-white/50 font-family transition-all duration-150 focus:outline-none focus:bg-white/15 focus:border-acento focus:shadow-[0_0_0_3px_rgba(67,97,238,0.1)] resize-none"></textarea>
+            </div>
+            
+            <!-- Botón enviar -->
+            <button type="submit" class="btn btn-whatsapp text-xl w-full md:w-auto">
+              <svg class="icono-boton" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+                <path d="m21.854 2.147-10.94 10.939" />
+              </svg>
+              <span>Enviar por WhatsApp</span>
+            </button>
+          </form>
         </div>
       </section>
     </main>
