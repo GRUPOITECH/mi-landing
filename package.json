@@ -2,23 +2,22 @@
   "name": "mi-landing",
   "version": "1.0.0",
   "description": "",
-  "main": "script.js",
   "scripts": {
     "build": "tailwindcss -i ./input.css -o ./styles.css",
     "watch": "tailwindcss -i ./input.css -o ./styles.css --watch"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/GRUPOITECH/landing_page.git"
+    "url": "git+https://github.com/GRUPOITECH/mi-landing.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/GRUPOITECH/landing_page/issues"
+    "url": "https://github.com/GRUPOITECH/mi-landing/issues"
   },
-  "homepage": "https://github.com/GRUPOITECH/landing_page#readme",
+  "homepage": "https://github.com/GRUPOITECH/mi-landing#readme",
   "devDependencies": {
     "autoprefixer": "^10.7.1",
     "postcss": "^8.5.35",
